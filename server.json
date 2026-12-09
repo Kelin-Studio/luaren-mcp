@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "studio.kelin/luaren",
+  "title": "LuaRén Singapore",
+  "description": "LuaRén Seoul skincare and colour, sold in Singapore: products, shades, SGD prices, shade finder, delivery, FAQ.",
+  "version": "1.0.0",
+  "websiteUrl": "https://luaren.club",
+  "repository": {
+    "url": "https://github.com/Kelin-Studio/luaren-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://luaren-mcp.kelin.studio/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "luaren-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

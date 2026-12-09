@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "luaren",
+  "version": "1.0.0",
+  "description": "LuaRén Singapore, a Seoul skincare and colour brand: search the four products, see shades and prices in SGD, find a lip and cheek shade, check delivery and returns, and get a link to buy",
+  "author": {
+    "name": "LuaRén Singapore",
+    "url": "https://luaren.club"
+  },
+  "homepage": "https://luaren.club",
+  "repository": "https://github.com/Kelin-Studio/luaren-mcp",
+  "license": "MIT",
+  "keywords": ["luaren", "skincare", "lip tint", "cheek tint", "sunscreen", "cica", "cleanser", "shade finder", "singapore", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LuaRén Singapore",
+        "shortDescription": "Skincare and colour from Seoul, sold in Singapore",
+        "longDescription": "LuaRén is a Seoul skincare and colour brand, sold in Singapore. Ask for anything about the range:\n\n- See the four products: Tinting Ombre Glow Lip & Cheek, Cica Sunscreen SPF50+ PA++++, Quick Foaming Skin Pack Cleanser and Pure Essence.\n- See the eight Lip & Cheek shades, the options and the prices in SGD.\n- Find a shade from three questions: the colour you reach for, how much colour, and where you will wear it.\n- Read ingredients as listed, how to use each product, delivery, returns and the shop FAQ.\n- Get a link to the product page to buy.\n\nNothing here places an order or takes a payment. Checkout happens on luaren.club.",
+        "developerName": "Kelin Studio",
+        "category": "Shopping",
+        "capabilities": ["Product search", "Shade finder", "Delivery and returns", "Shop FAQ"],
+        "websiteURL": "https://luaren.club",
+        "supportURL": "https://luaren.club",
+        "privacyPolicyURL": "https://luaren.club/privacy",
+        "termsOfServiceURL": "https://luaren.club/terms",
+        "defaultPrompt": [
+          "Which LuaRén lip and cheek shade suits me if I like a coral pink with a little shine?",
+          "Tell me about the Cica Sunscreen: price, ingredients and how to use it.",
+          "How much is delivery to Singapore and can I return an unopened product?"
+        ],
+        "brandColor": "#1C7895",
+        "brandColorDark": "#4FB3D0",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png"
+      }
+    },
+    "studio.kelin": {
+      "mcp": {
+        "public": "https://luaren-mcp.kelin.studio/mcp",
+        "serverCard": "https://luaren-mcp.kelin.studio/.well-known/mcp/server-card.json"
+      }
+    }
+  }
+}

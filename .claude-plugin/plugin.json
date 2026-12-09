@@ -1,0 +1,13 @@
+{
+  "name": "luaren",
+  "version": "1.0.0",
+  "description": "LuaRén Singapore, a Seoul skincare and colour brand: search products, see shades and SGD prices, find a lip and cheek shade, check delivery and returns, and get a link to buy",
+  "author": {
+    "name": "LuaRén Singapore",
+    "url": "https://luaren.club"
+  },
+  "homepage": "https://luaren.club",
+  "repository": "https://github.com/Kelin-Studio/luaren-mcp",
+  "license": "MIT",
+  "keywords": ["luaren", "skincare", "lip tint", "sunscreen", "shade finder", "singapore"]
+}

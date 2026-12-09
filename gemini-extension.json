@@ -1,0 +1,11 @@
+{
+  "name": "luaren",
+  "version": "1.0.0",
+  "description": "LuaRén Singapore, a Seoul skincare and colour brand: search products, see shades and SGD prices, find a lip and cheek shade, check delivery and returns, and get a link to buy",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "luaren": {
+      "httpUrl": "https://luaren-mcp.kelin.studio/mcp"
+    }
+  }
+}

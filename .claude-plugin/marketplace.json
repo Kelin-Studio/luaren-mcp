@@ -1,0 +1,15 @@
+{
+  "name": "luaren",
+  "description": "LuaRén Singapore, Seoul skincare and colour",
+  "owner": {
+    "name": "LuaRén Singapore",
+    "url": "https://luaren.club"
+  },
+  "plugins": [
+    {
+      "name": "luaren",
+      "source": "./",
+      "description": "LuaRén Singapore: search products, see shades and SGD prices, find a lip and cheek shade, check delivery and returns, and get a link to buy"
+    }
+  ]
+}

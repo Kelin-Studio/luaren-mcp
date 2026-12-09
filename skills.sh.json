@@ -1,0 +1,5 @@
+{
+  "name": "luaren",
+  "description": "LuaRén Singapore skills: a shop guide for the four products and a lip and cheek shade finder.",
+  "skills": ["skills/luaren-shop-guide", "skills/luaren-shade-finder"]
+}

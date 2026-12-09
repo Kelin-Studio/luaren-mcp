@@ -1,4 +1,4 @@
-# Kelin Studio — vault sync
+# Kelin Studio: vault sync
 # Drop this into each project repo at: .github/workflows/vault-sync.yml
 # On every push it records what changed into the Obsidian vault repo.
 #
@@ -8,7 +8,7 @@
 #   var     LLM_ENDPOINT       (optional) OpenAI-compatible local LLM URL (overrides Anthropic)
 #   var     LLM_MODEL          (optional) model name
 #
-# The vault repo is referenced below — update if the name/owner differs.
+# The vault repo is referenced below, update if the name/owner differs.
 
 name: Vault sync
 
@@ -96,7 +96,7 @@ jobs:
           fi
           git add -A
           git commit -m "vault-sync: ${{ github.repository }} @ ${{ github.ref_name }} (${{ github.sha }})"
-          # Other repos may push concurrently — rebase-retry a few times.
+          # Other repos may push concurrently, so rebase-retry a few times.
           for i in 1 2 3 4 5; do
             if git push; then echo "pushed"; exit 0; fi
             echo "push failed, rebasing (attempt $i)"; git pull --rebase --autostash || true

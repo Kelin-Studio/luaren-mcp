@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "studio.kelin/luaren",
+  "title": "LuaRén Singapore",
+  "version": "1.0.0",
+  "description": "LuaRén, the Seoul skincare and colour brand, sold in Singapore: search the four products, shades, prices in SGD, shade finder, delivery and returns, FAQ and a link to buy. Read-only, no sign-in.",
+  "websiteUrl": "https://luaren.club",
+  "repository": { "url": "https://github.com/Kelin-Studio/luaren-mcp", "source": "github" },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://luaren-mcp.kelin.studio/mcp", "supportedProtocolVersions": ["2025-11-25", "2025-06-18", "2025-03-26"] }
+  ],
+  "url": "https://luaren-mcp.kelin.studio/mcp",
+  "transport": "streamable-http",
+  "kind": "product",
+  "tools": ["search_products", "get_product", "find_shade", "get_delivery_and_returns", "get_faq", "get_buy_link"],
+  "_meta": {
+    "studio.kelin/auth": "none",
+    "studio.kelin/rate-limit": "60 requests a minute per client",
+    "studio.kelin/orders": "No tool orders or takes payment. Checkout is on https://luaren.club."
+  }
+}

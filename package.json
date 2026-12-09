@@ -1,0 +1,49 @@
+{
+  "name": "luaren-mcp",
+  "version": "1.0.0",
+  "description": "LuaRén Singapore for AI assistants: search the four products, shades, prices in SGD, shade finder, delivery and returns, FAQ and a link to buy. Hosted MCP server plus the same tools offline.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "luaren-mcp": "dist/src/cli.js"
+  },
+  "main": "dist/src/tools/index.js",
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && node --test dist/test/",
+    "start": "node dist/src/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kelin-Studio/luaren-mcp.git"
+  },
+  "homepage": "https://luaren.club",
+  "bugs": {
+    "url": "https://github.com/Kelin-Studio/luaren-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "luaren",
+    "korean-skincare",
+    "lip-tint",
+    "sunscreen",
+    "singapore",
+    "beauty",
+    "shade-finder"
+  ],
+  "mcpName": "studio.kelin/luaren",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
